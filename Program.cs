@@ -2,36 +2,36 @@
 {
     Console.WriteLine("Perhitungan");
 }
-static void tambah ()
+static void tambah (int a,  int b)
 {
-    int a = 10, b = 2, c = 0;
+    int c = 0;
 
     c = a + b;
     Console.WriteLine($"{a} + {b} = {c} ");
 }
-tambah();
-static void bagi()
+tambah(22, 3);
+static void bagi(int a, int b)
 {
-    int a = 10, b = 2, c = 0;
+    int c = 0;
 
     c = a / b;
     Console.WriteLine($"{a} / {b} = {c} ");
 }
-bagi();
-static void kali()
+bagi(32, 4);
+static void kali(int a, int b)
 {
-    int a = 10, b = 2, c = 0;
+    int c = 0;
 
     c = a * b;
     Console.WriteLine($"{a} * {b} = {c} ");
 }
-kali();
-static void dikurangi()
+kali(4, 7);
+static void dikurangi(int a, int b)
 {
-    int a = 10, b = 2, c = 0;
+    int  c = 0;
 
     c = a - b;
     Console.WriteLine($"{a} - {b} = {c} ");
 }
-dikurangi();
+dikurangi(6, 7);
 
